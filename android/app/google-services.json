@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "866594625102",
+    "project_id": "ar-jobs",
+    "storage_bucket": "ar-jobs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866594625102:android:b1dbc06fff08197a78151f",
+        "android_client_info": {
+          "package_name": "com.app.ar_jobs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866594625102-nrhun76q5gqqm9qsjdetvgk7ctbn20bl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.ar_jobs",
+            "certificate_hash": "aaabbca32b1a04c2080abebc40d2ae7d85831207"
+          }
+        },
+        {
+          "client_id": "866594625102-o870ftibhel1vku2t0ha8gj27vne8t8g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.ar_jobs",
+            "certificate_hash": "ee7d01820b82c89f406b1d7a15950b24743dc2f4"
+          }
+        },
+        {
+          "client_id": "866594625102-horo0hfa5pl7gg6ijqlu0rpbpdv2gpm7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh58tWI82Lib-95WKZ5p0qqc81pDwpLpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866594625102-horo0hfa5pl7gg6ijqlu0rpbpdv2gpm7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "866594625102-v1tp6s77lqnr9luqsuprn6qtgfblcu2f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.arJobs"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866594625102:android:2674980893af5e9d78151f",
+        "android_client_info": {
+          "package_name": "com.example.ar_jobs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866594625102-9jfm2824oqssb0mbququ1h8akmupl03a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ar_jobs",
+            "certificate_hash": "80191d472c5e48b7a3947e81163551b4428d3bc0"
+          }
+        },
+        {
+          "client_id": "866594625102-horo0hfa5pl7gg6ijqlu0rpbpdv2gpm7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh58tWI82Lib-95WKZ5p0qqc81pDwpLpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866594625102-horo0hfa5pl7gg6ijqlu0rpbpdv2gpm7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "866594625102-v1tp6s77lqnr9luqsuprn6qtgfblcu2f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.arJobs"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
